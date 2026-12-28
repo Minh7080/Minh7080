@@ -1,13 +1,11 @@
-# [Donate to MUDE](https://mude.org.do/)
+# [Donate to Mountain Respite & Mission Rescue Safety Animal Center Inc](https://www.every.org/mountain-respite-and-mission-rescue-safety-animal-center-inc)
 
-<p align="center">
-<img src="https://res.cloudinary.com/everydotorg/image/upload/c_lfill,w_24,h_24,dpr_2/c_crop,ar_24:24/q_auto,f_auto,fl_progressive/profile_pics/nq2kb47pemjzabbiczks" alt="logo"/>
-</p>
 
-MUDE empowers women in the Dominican Republic through financial inclusion, education, health, and community development.
 
-![cover image](https://res.cloudinary.com/everydotorg/image/upload/f_auto,c_limit,w_3840,q_80/profile_pics/jfzljib9ubppdnatl5ie)
+An organization focused on advocating or providing services for animals. It received its nonprofit status in 2019.
+
+
 
 
 *This charity is randomly fetch from [every.org](https://www.every.org).*
-*Last updated 2026-12-26T03:32:08.761Z*
+*Last updated 2026-12-28T03:34:46.694Z*
