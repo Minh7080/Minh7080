@@ -1,11 +1,11 @@
-# [Donate to Burlington Devine Mercy Association](https://www.every.org/burlington-devine-mercy-association)
+# [Donate to Miami Film Lab Inc](https://www.every.org/miami-film-lab-inc)
 
 
 
-Burlington Devine Mercy Association is a nonprofit religious or spiritual organization. It is based in Burlington, IA. It received its nonprofit status in 2002.
+An organization focused on arts, culture, or humanities. It received its nonprofit status in 2021.
 
 
 
 
 *This charity is randomly fetch from [every.org](https://www.every.org).*
-*Last updated 2026-12-31T03:59:26.840Z*
+*Last updated 2027-01-02T03:49:40.678Z*
